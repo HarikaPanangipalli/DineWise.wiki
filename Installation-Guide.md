@@ -15,7 +15,7 @@ cd DineWise.
 
 Create the virtual environment and install the dependencies. <br /> 
 ```bash 
-python -m venv env. <br />
+python -m venv env.
 source activate #macOS
 activate #Windows. 
 
