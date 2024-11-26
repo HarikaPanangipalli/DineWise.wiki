@@ -2,9 +2,9 @@
 
 Before proceeding, ensure the following are installed on your system:<br />
 
-Python 3.9 or above (for the backend).<br />
-Node.js 16.x or above and npm (for the frontend).<br /> 
-MongoDB 4.x or above (for the database).
+Python 3.9 or above (for the backend)<br />
+Node.js 16.x or above and npm (for the frontend)<br /> 
+MongoDB 4.x or above (for the database)
 
 ## Clone the Repository
 
@@ -15,25 +15,24 @@ cd DineWise.
 
 Create the virtual environment and install the dependencies. <br /> 
 ```bash 
-python -m venv env.
+python -m venv env
 source activate #macOS
-activate #Windows. 
+activate #Windows
 
 pip install -r requirements.txt. 
 ```
 ## For configuring environment variables create .env file
 
 ```bash
-JWT_SECRET=your_secret_key. 
-MONGODB_URI=your_mongo_uri. 
-GOOGLE_API_CREDENTIALS=your_google_api_credentials.  
+MONGODB_URI=your_mongo_uri 
+GOOGLE_API_CREDENTIALS=your_google_api_credentials 
 OPENAI_API_KEY=your_openai_api_key  
 ```
 ## Frontend Setup
 
 ```bash
-cd frontend. 
-npm install. 
+cd frontend 
+npm install 
 ```
 Material UI for better UI :
 ```bash
@@ -57,12 +56,12 @@ npm start
 ```
 ## Access the Application
 
-Open a browser and navigate to http://localhost:3000 to interact with the application. <br />
-The React frontend communicates with the FastAPI backend running at http://localhost:8000.
+Open a browser and navigate to http://localhost:3000 to interact with the application <br />
+The React frontend communicates with the FastAPI backend running at http://localhost:8000
 
 ## Troubleshooting
 ### Issue: 
-Module not found" when running backend commands. <br />
+Module not found when running backend commands. <br />
 ### Solution: 
 Ensure the virtual environment is activated before running uvicorn. <br />
 ### Issue: 
