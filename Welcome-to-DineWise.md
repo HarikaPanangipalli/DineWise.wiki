@@ -3,7 +3,7 @@
 This Wiki provides comprehensive documentation for DineWise, including:
 
 - [Installation Guide](https://github.com/HarikaPanangipalli/DineWise/wiki/Installation-Guide)
-- [User Manual](https://github.com/your-repo/DineWise/wiki/User-Manual)
+- [User Manual](https://github.com/HarikaPanangipalli/DineWise/wiki/User-Manual)
 
 DineWise is a meal planning and grocery management application that helps users:
 - Generate personalized meal recommendations.
