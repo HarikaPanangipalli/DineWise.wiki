@@ -8,13 +8,14 @@ MongoDB 4.x or above (for the database)
 
 ## Clone the Repository
 
-git clone https://github.com/your-repo/DineWise.git. <br />
+git clone https://github.com/HarikaPanangipalli/DineWise <br />
 cd DineWise. 
 
 ## Backend Setup
 
 Create the virtual environment and install the dependencies. <br /> 
 ```bash 
+cd dinewise-backend
 python3 -m venv env
 source env/bin/activate #macOS
 activate #Windows
