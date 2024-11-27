@@ -9,7 +9,7 @@ MongoDB 4.x or above (for the database)
 ## Clone the Repository
 
 git clone https://github.com/HarikaPanangipalli/DineWise <br />
-cd DineWise. 
+cd DineWise
 
 ## Backend Setup
 
@@ -21,7 +21,7 @@ source env/bin/activate #macOS
 activate #Windows
 
 
-pip install -r requirements.txt. 
+pip install -r requirements.txt 
 ```
 
 ### Backend server 
