@@ -19,42 +19,24 @@ python3 -m venv env
 source env/bin/activate #macOS
 activate #Windows
 
-pip install -r requirements.txt.  #macOS
-activate #Windows
 
 pip install -r requirements.txt. 
 ```
-## For configuring environment variables create .env file
 
-```bash
-MONGODB_URI=your_mongo_uri 
-GOOGLE_API_CREDENTIALS=your_google_api_credentials 
-OPENAI_API_KEY=your_openai_api_key  
-```
-## Frontend Setup
-
-```bash
-cd frontend 
-npm install 
-```
-Material UI for better UI :
-```bash
-npm install @mui/material @emotion/react @emotion/styled
-```
-## Run the Application
-
-### Starting the Backend server 
+### Backend server 
 
 ```bash
 
 uvicorn app.main:app --host localhost --port 8000
 
 ```
+
 ### Frontend 
 
 ```bash 
-
-npm start
+cd dinewise-frontend
+npm install 
+npm run dev
 
 ```
 ## Access the Application
@@ -64,10 +46,10 @@ The React frontend communicates with the FastAPI backend running at http://local
 
 ## Troubleshooting
 ### Issue: 
-Module not found when running backend commands. <br />
+Module not found when running backend commands <br />
 ### Solution: 
-Ensure the virtual environment is activated before running uvicorn. <br />
+Ensure the virtual environment is activated before running uvicorn <br />
 ### Issue: 
-React app doesn't start. <br />
+React app doesn't start <br />
 ### Solution: 
-Ensure Node.js and npm are installed. Run ``` npm install ``` again if dependencies are missing.
+Ensure Node.js and npm are installed. Run ``` npm install ``` again if dependencies are missing
