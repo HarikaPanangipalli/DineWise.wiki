@@ -74,15 +74,15 @@ Below are step-by-step instructions for using the application:
 ---
 
 ### 6. Managing Grocery Lists
-1. Navigate to the "Grocery List" section.
+1. After the extraction the groceries are displayed.
 2. Add groceries manually:
-   - Enter the item name and quantity.
    - Click "Add Item."
+    - Enter the item name and quantity.
 3. Edit existing items:
-   - Click the pencil icon next to the item.
-   - Update details and save changes.
+   - add the item in the search box
+   - Update the quantity.
 4. Remove items:
-   - Click the trash icon next to the item.
+   - Click the delete next to the item.
 
 <img src="https://github.com/HarikaPanangipalli/DineWise/blob/main/DineWise%20Images/Groceries%20Extraction.png" alt="Groceries extraction" width="600">
 
@@ -92,10 +92,9 @@ Below are step-by-step instructions for using the application:
 
 
 ### 7. Meal Plan Generation
-1. Navigate to the "Meal Planner" section.
-2. Select your dietary preferences (e.g., Vegetarian, Vegan, Non-Vegetarian).
-3. Choose a cuisine type (e.g., Indian, Italian, Chinese).
-4. Click the "Generate Meal Plan" button.
+
+1. Click the "Generate Meal Plan" button.
+2. According to the preferences the meal is generated
 
 <img src="https://github.com/HarikaPanangipalli/DineWise/blob/main/DineWise%20Images/Meal%20Generation%20Button.png" alt="Meal Generation Button" width="600">
 <img src="https://github.com/HarikaPanangipalli/DineWise/blob/main/DineWise%20Images/Meal%20Plan%20generation.png" alt="Meal Plan Generation" width="600">
@@ -105,10 +104,9 @@ Below are step-by-step instructions for using the application:
 ---
 
 ### 8. Post Extraction Review
-1. After grocery extraction or meal plan generation, you can review the results in the respective sections.
-2. Make any final changes to the extracted grocery list or generated meal plan.
-
+1. We can see the previous generated meal in the side bar
 <img src="https://github.com/HarikaPanangipalli/DineWise/blob/main/DineWise%20Images/Post%20extraction.png" alt="Post Extraction" width="600">
+
 **Expected Outcome:** Finalized grocery lists or meal plans ready for use.
 
 ---
